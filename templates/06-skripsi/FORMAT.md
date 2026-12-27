@@ -63,3 +63,33 @@ karena akan ditambahkan dengan tool khusus.
 5. Di mesin tanpa Times New Roman dan Calibri, Typst memakai
    Liberation Serif dan Carlito yang metriknya setara, jadi posisi
    teks tetap sama walaupun bentuk hurufnya sedikit berbeda.
+
+## Perbandingan dengan Buku Panduan Skripsi FST
+
+Dicek terhadap `panduan-skripsi-fst-unida-2026.pdf` (Draf Buku Panduan
+Skripsi Fakultas Saintek 2025-2030, 45 halaman), Bab VIII Panduan
+Penulisan Skripsi. Ada perbedaan nyata antara PDF acuan yang sudah
+diterima perpustakaan dan buku panduan:
+
+| Aspek | Buku panduan | PDF acuan dan template ini |
+| --- | --- | --- |
+| Bahasa | Inggris atau Arab | Inggris, sesuai |
+| Font | Times New Roman 12 | sama |
+| Spasi | 2 spasi, jarak antarparagraf 6pt | spasi 1,5 |
+| Margin | kiri dan atas 4 cm, kanan dan bawah 3 cm | sekitar 2,54 cm semua sisi |
+| Indentasi awal alinea | 1,27 cm | 36pt, sama dengan 1,27 cm |
+| Judul bab | huruf kapital, tebal, simetris, 4 cm dari tepi atas | "Chapter 1 Introduction", tebal, di tengah, sekitar 2,54 cm dari tepi atas |
+| Sitasi dan daftar pustaka | Chicago Manual of Style sistem footnote | sama, Chicago notes |
+| Halaman awal | Judul, Abstrak, Lembar Pengesahan, Pernyataan Orisinalitas, Ucapan Terimakasih, Daftar Isi, Daftar Tabel, Daftar Gambar, Daftar Lampiran | sampul, halaman judul, pengesahan, pernyataan, kata pengantar, abstrak, daftar isi, daftar tabel, daftar gambar, tanpa daftar lampiran |
+| Bab II | Landasan Teori lalu Penelitian Terdahulu | Penelitian Terdahulu lalu Landasan Teori |
+| Bab I | Latar Belakang Studi, Pernyataan Masalah, Tujuan, Signifikansi, Ruang Lingkup, Diskusi Sistematis | sama isinya, nama subbab versi Inggrisnya |
+
+Perbaikan yang sudah dilakukan: variabel `sesuai-panduan` di bagian
+atas `main.typ`. Bila diubah menjadi `true`, margin menjadi kiri dan
+atas 4 cm serta kanan dan bawah 3 cm, spasi menjadi 2 dengan jarak
+antarparagraf 6pt, dan judul bab menjadi huruf kapital. Bila `false`
+(bawaan), formatnya persis PDF acuan. Urutan halaman awal dan urutan
+subbab Bab II tidak diubah otomatis karena itu struktur isi, sesuaikan
+sendiri bila fakultas menegakkan panduan. Konfirmasi ke program studi
+sebelum mengumpulkan, karena skripsi acuan yang formatnya menyimpang
+ini nyatanya diterima dan tersimpan di perpustakaan.

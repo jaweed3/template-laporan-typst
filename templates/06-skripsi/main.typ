@@ -7,8 +7,16 @@
 //
 // Cara pakai: ganti variabel di bawah, tulis isi tiap bab,
 // lalu compile: typst compile main.typ
+//
+// PENTING: format PDF acuan berbeda dari Buku Panduan Skripsi FST
+// (margin 2,54 cm dan spasi 1,5 lawan margin 4/3 cm dan spasi 2).
+// Ubah sesuai-panduan menjadi true untuk memakai format panduan:
+// margin kiri dan atas 4 cm, kanan dan bawah 3 cm, spasi 2, jarak
+// antarparagraf 6pt, judul bab huruf kapital. Perbandingan lengkap
+// ada di FORMAT.md.
 // ============================================================
 
+#let sesuai-panduan = false
 #let judul = "TITLE OF THE THESIS WRITTEN IN CAPITAL LETTERS"
 #let nama = "Nama Mahasiswa"
 #let nim = "4320xxxxxxxx"
@@ -32,9 +40,9 @@
 // A4. Margin kiri 72pt, kanan 69pt (tepi teks kanan di 526,3pt),
 // atas 72pt, bawah 72pt. Font Times New Roman 12pt.
 // Jarak antarbaris isi 20,7pt (spasi 1,5 ala Word).
-#set page(paper: "a4", margin: (left: 72pt, right: 72pt, top: 72pt, bottom: 72pt))
+#set page(paper: "a4", margin: if sesuai-panduan { (left: 4cm, right: 3cm, top: 4cm, bottom: 3cm) } else { (left: 72pt, right: 72pt, top: 72pt, bottom: 72pt) })
 #set text(font: ("Times New Roman", "Liberation Serif", "Linux Libertine O"), size: 12pt, lang: "en")
-#set par(justify: true, leading: 12.9pt, spacing: 24.6pt, first-line-indent: (amount: 36pt, all: true))
+#set par(justify: true, leading: if sesuai-panduan { 19.8pt } else { 12.9pt }, spacing: if sesuai-panduan { 23.5pt } else { 24.6pt }, first-line-indent: (amount: 36pt, all: true))
 
 // Judul bab: tebal 12pt di tengah, "Chapter N Judul".
 // Subbab: tebal 12pt, nomor "1.1." menjorok 18pt.
@@ -48,7 +56,7 @@
   counter(figure.where(kind: image)).update(0)
   counter(figure.where(kind: table)).update(0)
   if it.numbering != none { pagebreak(weak: true) }
-  align(center, block(above: 0pt, below: 12.7pt, it))
+  align(center, block(above: 0pt, below: 12.7pt, if sesuai-panduan and it.numbering != none { upper(it) } else { it }))
 }
 #show heading.where(level: 2): it => pad(left: 18pt, block(above: 20.7pt, below: 0pt, it)) + v(13.8pt)
 #show heading.where(level: 3): it => pad(left: 36pt, block(above: 20.7pt, below: 0pt, it)) + v(13.8pt)

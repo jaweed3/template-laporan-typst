@@ -55,3 +55,33 @@ sama.
 5. Isi contoh berupa kerangka dan kalimat penuntun mengikuti
    struktur proposal acuan, bukan menyalin isinya. Judul, nama, NIM,
    penguji, dan tanggal diganti variabel di bagian atas `main.typ`.
+
+## Perbandingan dengan Buku Panduan Skripsi FST
+
+Dicek terhadap `panduan-skripsi-fst-unida-2026.pdf` (Draf Buku Panduan
+Skripsi Fakultas Saintek 2025-2030, 45 halaman), Bab VIII Panduan
+Penulisan Skripsi. Proposal acuan yang sudah diuji ini berbeda cukup
+jauh dari buku panduan:
+
+| Aspek | Buku panduan | PDF acuan dan template ini |
+| --- | --- | --- |
+| Bahasa | Inggris atau Arab, kalimat pasif, kata ganti "penulis" | bahasa Indonesia, kata ganti "saya" |
+| Font | Times New Roman 12 | sama |
+| Spasi | 2 spasi, jarak antarparagraf 6pt | spasi tunggal |
+| Margin | kiri dan atas 4 cm, kanan dan bawah 3 cm | kiri 4 cm, atas 3 cm, kanan sekitar 3 cm |
+| Indentasi awal alinea | 1,27 cm | 36pt, sama dengan 1,27 cm |
+| Struktur | Halaman Judul, Lembar Pengesahan Proposal, Daftar Isi, BAB I Pendahuluan, BAB II Tinjauan Literatur dan Kerangka Teori, BAB III Metode Penelitian, Daftar Pustaka, Lampiran | sampul, pengesahan, daftar isi, daftar tabel, daftar gambar, daftar lampiran, bagian 1 sampai 7, daftar pustaka, lampiran |
+| Bab I | latar belakang, rumusan masalah berbentuk kalimat tanya, tujuan, manfaat | latar belakang, rumusan masalah, batasan masalah, tujuan, kegunaan |
+| Bab II | landasan teori, penelitian terdahulu, kerangka berpikir, hipotesis | kajian pustaka berisi penelitian terdahulu dan landasan teori, tanpa kerangka berpikir dan hipotesis |
+| Bab III | jenis pendekatan, objek, sumber data, pengumpulan data, analisis data | metode penelitian berisi waktu dan tempat, alat dan bahan, tahapan, sistematika pembahasan |
+| Sitasi dan daftar pustaka | Chicago Manual of Style sistem footnote | APA, sitasi dalam teks |
+
+Perbaikan yang sudah dilakukan: variabel `sesuai-panduan` di bagian
+atas `main.typ`. Bila diubah menjadi `true`, margin menjadi kiri dan
+atas 4 cm serta kanan dan bawah 3 cm, spasi menjadi 2 dengan jarak
+antarparagraf 6pt, dan daftar pustaka memakai gaya Chicago notes.
+Bila `false` (bawaan), formatnya persis PDF acuan. Bahasa, struktur
+bab, dan bentuk rumusan masalah tidak diubah otomatis karena itu isi,
+sesuaikan sendiri bila fakultas menegakkan panduan. Konfirmasi ke
+program studi sebelum seminar proposal, karena proposal acuan yang
+formatnya menyimpang ini nyatanya sudah disahkan dan diuji.

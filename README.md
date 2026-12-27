@@ -24,7 +24,11 @@ untuk dokumen kuliah, spasi 1,5, indentasi baris pertama 36pt, logo
 UNIDA di sampul), dan tiap foldernya punya `FORMAT.md` berisi
 disclaimer dan rincian formatnya. Template 06 sampai 08 formatnya
 hasil pengukuran langsung dari PDF acuan, rincian pengukurannya juga
-ada di `FORMAT.md` masing-masing.
+ada di `FORMAT.md` masing-masing. Khusus template 06 dan 08, format
+PDF acuannya berbeda dari Buku Panduan Skripsi FST (margin, spasi,
+dan untuk proposal juga bahasa, struktur, dan gaya sitasi).
+Perbandingannya ditulis di `FORMAT.md` masing-masing, dan keduanya
+punya variabel `sesuai-panduan` untuk beralih ke format panduan.
 
 ## Cara pakai
 

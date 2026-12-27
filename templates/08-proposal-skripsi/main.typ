@@ -6,8 +6,16 @@
 //
 // Cara pakai: ganti variabel di bawah, tulis isi tiap bagian,
 // lalu compile: typst compile main.typ
+//
+// PENTING: format PDF acuan berbeda dari Buku Panduan Skripsi FST
+// (bahasa Indonesia, spasi tunggal, sitasi APA lawan bahasa Inggris
+// atau Arab, spasi 2, sitasi Chicago footnote). Ubah sesuai-panduan
+// menjadi true untuk memakai format panduan pada margin, spasi, dan
+// gaya daftar pustaka. Bahasa dan struktur bab tetap harus
+// disesuaikan sendiri. Perbandingan lengkap ada di FORMAT.md.
 // ============================================================
 
+#let sesuai-panduan = false
 #let judul = [JUDUL PROPOSAL SKRIPSI DITULIS DENGAN HURUF KAPITAL]
 #let nama = "Nama Mahasiswa"
 #let nim = "4320xxxxxxxx"
@@ -21,9 +29,9 @@
 // A4, margin kiri 113,4pt (4 cm), kanan 82,7pt, atas 85pt (3 cm).
 // Times New Roman 12pt, spasi tunggal 13,8pt, jarak antarparagraf
 // 23,8pt, indentasi baris pertama 36pt.
-#set page(paper: "a4", margin: (left: 113.4pt, right: 85.7pt, top: 85pt, bottom: 72pt))
+#set page(paper: "a4", margin: if sesuai-panduan { (left: 4cm, right: 3cm, top: 4cm, bottom: 3cm) } else { (left: 113.4pt, right: 85.7pt, top: 85pt, bottom: 72pt) })
 #set text(font: ("Times New Roman", "Liberation Serif", "Linux Libertine O"), size: 12pt, lang: "id")
-#set par(justify: true, leading: 5.5pt, spacing: 15.4pt, first-line-indent: (amount: 36pt, all: true))
+#set par(justify: true, leading: if sesuai-panduan { 19.8pt } else { 5.5pt }, spacing: if sesuai-panduan { 23.5pt } else { 15.4pt }, first-line-indent: (amount: 36pt, all: true))
 
 // Judul bagian tebal 12pt: "1. Latar Belakang Masalah",
 // "6.1. Penelitian Terdahulu", "6.2.1 Landasan Teori".
@@ -140,7 +148,7 @@
 #set par(first-line-indent: 0pt, spacing: 8.8pt)
 Lampiran 1. Judul lampiran pertama #box(width: 1fr, repeat[.]) 35 \
 Lampiran 2. Judul lampiran kedua #box(width: 1fr, repeat[.]) 43
-#set par(first-line-indent: (amount: 36pt, all: true), spacing: 15.4pt)
+#set par(first-line-indent: (amount: 36pt, all: true), spacing: if sesuai-panduan { 23.5pt } else { 15.4pt })
 
 // ---------- Isi: nomor halaman arab mulai 1, tengah bawah ----------
 #pagebreak()
@@ -289,13 +297,13 @@ berikut:
 #pad(left: 18pt)[1. Kesimpulan \ 2. Saran]
 #text(weight: "bold")[DAFTAR PUSTAKA] \
 #text(weight: "bold")[LAMPIRAN-LAMPIRAN]
-#set par(first-line-indent: (amount: 36pt, all: true), spacing: 15.4pt)
+#set par(first-line-indent: (amount: 36pt, all: true), spacing: if sesuai-panduan { 23.5pt } else { 15.4pt })
 
 // ---------- Daftar pustaka APA ----------
 #judul-depan(outlined: true)[DAFTAR PUSTAKA]
 #v(8pt)
-#set par(first-line-indent: 0pt, hanging-indent: 36pt, spacing: 15.4pt)
-#bibliography("refs.bib", title: none, style: "apa", full: true)
+#set par(first-line-indent: 0pt, hanging-indent: 36pt, spacing: if sesuai-panduan { 23.5pt } else { 15.4pt })
+#bibliography("refs.bib", title: none, style: if sesuai-panduan { "chicago-notes" } else { "apa" }, full: true)
 
 // ---------- Lampiran ----------
 #judul-depan(outlined: true)[LAMPIRAN]
