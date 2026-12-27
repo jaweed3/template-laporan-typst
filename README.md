@@ -16,6 +16,7 @@ ganti variabel di bagian atas `main.typ`, lalu tulis isinya.
 | `templates/05-laporan-magang` | Laporan magang atau PKL | Sampul, lembar pengesahan, daftar isi, logbook harian di lampiran |
 | `templates/06-skripsi` | Skripsi bahasa Inggris format UNIDA Gontor | Hasil pengukuran langsung dari PDF skripsi yang sudah diterima perpustakaan, lihat `FORMAT.md` di foldernya |
 | `templates/07-proposal-magang` | Proposal kegiatan magang format UNIDA Gontor | Hasil pengukuran langsung dari PDF proposal magang yang sudah jadi, lihat `FORMAT.md` di foldernya |
+| `templates/08-proposal-skripsi` | Proposal skripsi format UNIDA Gontor | Hasil pengukuran langsung dari PDF proposal skripsi yang sudah diuji, lihat `FORMAT.md` di foldernya |
 
 ## Cara pakai
 
