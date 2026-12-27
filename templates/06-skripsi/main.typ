@@ -8,15 +8,15 @@
 // Cara pakai: ganti variabel di bawah, tulis isi tiap bab,
 // lalu compile: typst compile main.typ
 //
-// PENTING: format PDF acuan berbeda dari Buku Panduan Skripsi FST
-// (margin 2,54 cm dan spasi 1,5 lawan margin 4/3 cm dan spasi 2).
-// Ubah sesuai-panduan menjadi true untuk memakai format panduan:
+// Format bawaan mengikuti Buku Panduan Skripsi FST yang resmi:
 // margin kiri dan atas 4 cm, kanan dan bawah 3 cm, spasi 2, jarak
-// antarparagraf 6pt, judul bab huruf kapital. Perbandingan lengkap
-// ada di FORMAT.md.
+// antarparagraf 6pt, judul bab huruf kapital, struktur halaman awal
+// dan bab sesuai panduan. Format PDF acuan berbeda (margin 2,54 cm,
+// spasi 1,5); ubah sesuai-panduan menjadi false bila format acuan
+// yang mau dipakai. Perbandingan lengkap ada di FORMAT.md.
 // ============================================================
 
-#let sesuai-panduan = false
+#let sesuai-panduan = true
 #let judul = "TITLE OF THE THESIS WRITTEN IN CAPITAL LETTERS"
 #let nama = "Nama Mahasiswa"
 #let nim = "4320xxxxxxxx"
@@ -131,9 +131,21 @@
 #halaman-sampul()
 #halaman-sampul()
 
-// ---------- Halaman pengesahan (i) ----------
+// ---------- Abstrak (i) ----------
 #set page(numbering: "i", number-align: bottom + center)
 #counter(page).update(1)
+#page[
+  #judul-depan[ABSTRACT]
+  #set par(first-line-indent: 0pt)
+  Write the abstract in one paragraph: background, purpose, method,
+  main results with numbers, and conclusion. Keywords are written
+  in bold below the abstract.
+
+  #v(52pt)
+  #text(weight: "bold")[Keywords: first keyword, second keyword, third keyword]
+]
+
+// ---------- Halaman pengesahan ----------
 #page[
   #set par(justify: false, first-line-indent: 0pt, leading: 6pt, spacing: 14pt)
   #align(center)[
@@ -244,19 +256,6 @@
   ]
 ]
 
-// ---------- Abstrak (v) ----------
-#page[
-  #judul-depan[ABSTRACT]
-  #set par(first-line-indent: 0pt)
-  Tuliskan abstrak dalam satu paragraf: latar belakang, tujuan, metode,
-  hasil utama dengan angka, dan kesimpulan. Di PDF acuan, abstrak
-  diketik rata kanan-kiri tanpa indentasi baris pertama, spasi 1,5,
-  dan kata kunci ditulis tebal di bawahnya dengan jarak yang lebar.
-
-  #v(52pt)
-  #text(weight: "bold")[Keywords: kata kunci pertama, kata kunci kedua, kata kunci ketiga]
-]
-
 // ---------- Daftar isi, tabel, gambar ----------
 #page[
   #judul-depan[Table of contents]
@@ -272,6 +271,12 @@
   #judul-depan[List of Images]
   #show outline.entry: set text(style: "italic", size: 10pt)
   #outline(title: none, target: figure.where(kind: image))
+]
+#page[
+  #judul-depan[List of Appendices]
+  #set par(first-line-indent: 0pt, spacing: 8.8pt)
+  Appendix 1. Title of the first appendix #box(width: 1fr, repeat[.]) 1 \
+  Appendix 2. Title of the second appendix #box(width: 1fr, repeat[.]) 2
 ]
 
 // ---------- Isi: nomor halaman arab dari 1 ----------
@@ -303,14 +308,27 @@
 ]
 == Purpose of the research
 #isi-bab[Tuliskan tujuan penelitian sesuai rumusan masalah.]
-== Scope of the Problem
+== Significance of the Research
 #isi-bab[Tuliskan batasan masalah penelitian.]
-== Research Benefits
+== Scope of the Study
 #isi-bab[Tuliskan manfaat teoretis dan praktis penelitian.]
 == Discussion Systematics
 #isi-bab[Tuliskan sistematika penulisan bab demi bab.]
 
 = Literature Review
+== Theoretical Framework
+#isi-bab[
+  Uraikan landasan teori yang dipakai. Gambar diberi keterangan miring
+  di bawahnya seperti contoh berikut.
+
+  #figure(
+    rect(width: 70%, height: 120pt, stroke: 0.5pt + luma(170))[
+      #align(center + horizon)[Tempel gambar di sini]
+    ],
+    caption: [Nama gambar],
+  )
+]
+
 == Previous Research
 #isi-bab[
   Uraikan penelitian terdahulu satu per satu, lalu rangkum
@@ -326,23 +344,14 @@
     caption: [Comparison of Past Research with Current Research],
   )
 ]
-== Theoretical Framework
-#isi-bab[
-  Uraikan landasan teori yang dipakai. Gambar diberi keterangan miring
-  di bawahnya seperti contoh berikut.
-
-  #figure(
-    rect(width: 70%, height: 120pt, stroke: 0.5pt + luma(170))[
-      #align(center + horizon)[Tempel gambar di sini]
-    ],
-    caption: [Nama gambar],
-  )
-]
-
 = Research Methodology
-== Time and Research
+== Time and Location of the Research
 #isi-bab[Tuliskan waktu dan tempat penelitian.]
-== Research Materials and Tools
+== Tools and Materials
+
+Sebutkan alat dan bahan penelitian.
+
+== Research Model
 #isi-bab[Tuliskan bahan dan alat yang digunakan.]
 == Research Stages
 #isi-bab[Tuliskan tahapan penelitian secara berurutan.]

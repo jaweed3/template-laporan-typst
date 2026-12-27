@@ -76,12 +76,14 @@ jauh dari buku panduan:
 | Bab III | jenis pendekatan, objek, sumber data, pengumpulan data, analisis data | metode penelitian berisi waktu dan tempat, alat dan bahan, tahapan, sistematika pembahasan |
 | Sitasi dan daftar pustaka | Chicago Manual of Style sistem footnote | APA, sitasi dalam teks |
 
-Perbaikan yang sudah dilakukan: variabel `sesuai-panduan` di bagian
-atas `main.typ`. Bila diubah menjadi `true`, margin menjadi kiri dan
-atas 4 cm serta kanan dan bawah 3 cm, spasi menjadi 2 dengan jarak
-antarparagraf 6pt, dan daftar pustaka memakai gaya Chicago notes.
-Bila `false` (bawaan), formatnya persis PDF acuan. Bahasa, struktur
-bab, dan bentuk rumusan masalah tidak diubah otomatis karena itu isi,
-sesuaikan sendiri bila fakultas menegakkan panduan. Konfirmasi ke
-program studi sebelum seminar proposal, karena proposal acuan yang
-formatnya menyimpang ini nyatanya sudah disahkan dan diuji.
+Keputusan pemilik repo: template ini mengikuti buku panduan yang
+resmi. Bawaannya sekarang bahasa Inggris, struktur Halaman Judul,
+Lembar Pengesahan Proposal, Daftar Isi, CHAPTER I Introduction,
+CHAPTER II Literature Review and Theoretical Framework, CHAPTER III
+Research Methodology, Bibliography, dan Appendix, dengan rumusan
+masalah berbentuk kalimat tanya, kerangka konseptual, hipotesis, dan
+sitasi Chicago footnote. Variabel `sesuai-panduan` bawaannya `true`
+(margin kiri dan atas 4 cm, kanan dan bawah 3 cm, spasi 2, jarak
+antarparagraf 6pt, Chicago); mengubahnya menjadi `false` hanya
+mengembalikan margin, spasi, dan gaya daftar pustaka versi PDF
+acuan, bahasa dan strukturnya tetap struktur panduan.

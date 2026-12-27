@@ -84,12 +84,13 @@ diterima perpustakaan dan buku panduan:
 | Bab II | Landasan Teori lalu Penelitian Terdahulu | Penelitian Terdahulu lalu Landasan Teori |
 | Bab I | Latar Belakang Studi, Pernyataan Masalah, Tujuan, Signifikansi, Ruang Lingkup, Diskusi Sistematis | sama isinya, nama subbab versi Inggrisnya |
 
-Perbaikan yang sudah dilakukan: variabel `sesuai-panduan` di bagian
-atas `main.typ`. Bila diubah menjadi `true`, margin menjadi kiri dan
-atas 4 cm serta kanan dan bawah 3 cm, spasi menjadi 2 dengan jarak
-antarparagraf 6pt, dan judul bab menjadi huruf kapital. Bila `false`
-(bawaan), formatnya persis PDF acuan. Urutan halaman awal dan urutan
-subbab Bab II tidak diubah otomatis karena itu struktur isi, sesuaikan
-sendiri bila fakultas menegakkan panduan. Konfirmasi ke program studi
-sebelum mengumpulkan, karena skripsi acuan yang formatnya menyimpang
-ini nyatanya diterima dan tersimpan di perpustakaan.
+Keputusan pemilik repo: template ini mengikuti buku panduan yang
+resmi. Bawaannya sekarang `sesuai-panduan = true`: margin kiri dan
+atas 4 cm serta kanan dan bawah 3 cm, spasi 2 dengan jarak
+antarparagraf 6pt, judul bab huruf kapital, urutan halaman awal
+Judul, Abstrak, Pengesahan, Pernyataan Orisinalitas, Ucapan
+Terimakasih, Daftar Isi, Daftar Tabel, Daftar Gambar, Daftar
+Lampiran, Bab I dengan subbab panduan, Bab II Landasan Teori sebelum
+Penelitian Terdahulu, dan Bab III dengan model penelitian. Mengubah
+`sesuai-panduan` menjadi `false` hanya mengembalikan margin, spasi,
+dan judul bab versi PDF acuan, strukturnya tetap struktur panduan.

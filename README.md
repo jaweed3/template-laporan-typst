@@ -14,9 +14,9 @@ ganti variabel di bagian atas `main.typ`, lalu tulis isinya.
 | `templates/03-proposal-proyek` | Proposal lomba, proyek, dan kegiatan | Format umum, belum ada PDF acuan, lihat `FORMAT.md` di foldernya |
 | `templates/04-artikel-paper` | Artikel atau paper satu kolom | Format umum, belum ada PDF acuan, lihat `FORMAT.md` di foldernya |
 | `templates/05-laporan-magang` | Laporan magang atau PKL | Format umum, belum ada PDF acuan, lihat `FORMAT.md` di foldernya |
-| `templates/06-skripsi` | Skripsi bahasa Inggris format UNIDA Gontor | Hasil pengukuran langsung dari PDF skripsi yang sudah diterima perpustakaan, lihat `FORMAT.md` di foldernya |
+| `templates/06-skripsi` | Skripsi bahasa Inggris format UNIDA Gontor | Mengikuti Buku Panduan Skripsi FST, perbandingan dengan PDF acuan ada di `FORMAT.md` di foldernya |
 | `templates/07-proposal-magang` | Proposal kegiatan magang format UNIDA Gontor | Hasil pengukuran langsung dari PDF proposal magang yang sudah jadi, lihat `FORMAT.md` di foldernya |
-| `templates/08-proposal-skripsi` | Proposal skripsi format UNIDA Gontor | Hasil pengukuran langsung dari PDF proposal skripsi yang sudah diuji, lihat `FORMAT.md` di foldernya |
+| `templates/08-proposal-skripsi` | Proposal skripsi format UNIDA Gontor | Mengikuti Buku Panduan Skripsi FST, perbandingan dengan PDF acuan ada di `FORMAT.md` di foldernya |
 
 Template 01 sampai 05 belum punya PDF acuan. Formatnya format umum
 yang diseragamkan satu sama lain (Times New Roman, margin kiri 4 cm
@@ -26,9 +26,9 @@ disclaimer dan rincian formatnya. Template 06 sampai 08 formatnya
 hasil pengukuran langsung dari PDF acuan, rincian pengukurannya juga
 ada di `FORMAT.md` masing-masing. Khusus template 06 dan 08, format
 PDF acuannya berbeda dari Buku Panduan Skripsi FST (margin, spasi,
-dan untuk proposal juga bahasa, struktur, dan gaya sitasi).
-Perbandingannya ditulis di `FORMAT.md` masing-masing, dan keduanya
-punya variabel `sesuai-panduan` untuk beralih ke format panduan.
+dan untuk proposal juga bahasa, struktur, dan gaya sitasi), jadi
+keduanya sekarang mengikuti buku panduan yang resmi sebagai bawaan.
+Perbandingannya ditulis di `FORMAT.md` masing-masing.
 
 ## Cara pakai
 
