@@ -30,6 +30,20 @@ dan untuk proposal juga bahasa, struktur, dan gaya sitasi), jadi
 keduanya sekarang mengikuti buku panduan yang resmi sebagai bawaan.
 Perbandingannya ditulis di `FORMAT.md` masing-masing.
 
+## Panduan skripsi
+
+Insyaallah template skripsi (`06-skripsi`) dan proposal skripsi
+(`08-proposal-skripsi`) sudah disesuaikan dengan Buku Panduan Skripsi
+Fakultas Sains dan Teknologi UNIDA Gontor: bahasa Inggris, Times New
+Roman 12, spasi 2, margin kiri dan atas 4 cm serta kanan dan bawah
+3 cm, indentasi alinea 1,27 cm, judul bab huruf kapital, sitasi
+Chicago sistem footnote, dan struktur bab sesuai panduan. File
+panduannya disertakan di repo ini supaya bisa dicek langsung:
+[panduan-skripsi-fst-unida-2026.pdf](docs/panduan-skripsi-fst-unida-2026.pdf).
+Tetap konfirmasi ke program studi sebelum mengumpulkan, karena
+panduan bisa diperbarui dan ketentuan tiap program studi bisa
+berbeda.
+
 ## Cara pakai
 
 1. Pasang Typst dari https://typst.app atau `cargo install typst-cli`.
