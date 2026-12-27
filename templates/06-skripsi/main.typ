@@ -24,10 +24,9 @@
 #let penguji = ("Nama Penguji, S.ST., M.T.", "NIY. 000000")
 #let dekan = ("Nama Dekan, M.Sc.", "NIY. 000000")
 #let ketua-prodi = ("Nama Ketua Program Studi, S.ST., M.T.", "NIY. 000000")
-// Ganti dengan file logo asli, contoh: image("logo.png", width: 99pt)
-#let logo = rect(width: 99pt, height: 135pt, stroke: 0.5pt + luma(170))[
-  #align(center + horizon)[Logo universitas]
-]
+// Logo UNIDA Gontor, tinggi 135pt sesuai ukuran di PDF acuan
+// (kotak gambar aslinya 99 x 135pt).
+#let logo = image("logo-unida.png", height: 135pt)
 
 // ---------- Format terukur ----------
 // A4. Margin kiri 72pt, kanan 69pt (tepi teks kanan di 526,3pt),
