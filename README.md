@@ -1,9 +1,14 @@
 # Template Laporan Typst
 
-Kumpulan template dokumen berbahasa Indonesia berbasis [Typst](https://typst.app),
-dibuat supaya laporan kuliah tidak perlu lagi disusun dari nol di Word atau LaTeX.
-Setiap template berdiri sendiri dalam satu folder, jadi cukup salin foldernya,
-ganti variabel di bagian atas `main.typ`, lalu tulis isinya.
+Kumpulan template dokumen berbasis [Typst](https://typst.app) yang
+insyaallah sudah disesuaikan dengan kebutuhan mahasiswa Universitas
+Darussalam Gontor (UNIDA), dari laporan praktikum per pertemuan,
+makalah dan tugas kuliah, proposal proyek dan lomba, artikel atau
+paper, proposal dan laporan magang, sampai proposal skripsi dan
+skripsi. Dibuat supaya dokumen kuliah tidak perlu lagi disusun dari
+nol di Word atau LaTeX. Setiap template berdiri sendiri dalam satu
+folder, jadi cukup salin foldernya, ganti variabel di bagian atas
+`main.typ`, lalu tulis isinya.
 
 ## Daftar template
 
