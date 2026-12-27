@@ -49,3 +49,10 @@ make
   `#image("screenshot.png", width: 85%)` di dalam `#figure(...)`.
 - Format tiap kampus dan jurnal bisa berbeda. Sesuaikan margin, spasi, dan
   gaya sitasi dengan panduan resmi sebelum mengumpulkan.
+
+## Lisensi
+
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+Repo ini memakai lisensi [MIT + No Capture (MITNC-1.1)](LICENSE): hak ala MIT
+untuk semua orang, kecuali pihak yang dikecualikan dalam teks lisensinya.
