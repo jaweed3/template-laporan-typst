@@ -1,5 +1,7 @@
 // ============================================================
 // Template Laporan Praktikum
+// Belum ada PDF acuan, format umum yang diseragamkan dengan
+// template lain di repo ini. Rinciannya di FORMAT.md.
 // Cara pakai: ganti variabel di bawah ini, lalu tulis isinya.
 // Compile: typst compile main.typ
 // ============================================================
@@ -14,12 +16,12 @@
 #let tanggal = "27 Desember 2026"
 
 // ---------- Pengaturan halaman dan teks ----------
-#set page(paper: "a4", margin: 2.54cm, numbering: "1", number-align: bottom + center)
+#set page(paper: "a4", margin: (left: 4cm, right: 3cm, top: 3cm, bottom: 3cm), numbering: "1", number-align: bottom + center)
 #set text(font: ("Times New Roman", "Liberation Serif", "Linux Libertine O"), size: 12pt, lang: "id")
-#set par(justify: true, leading: 0.85em, spacing: 1.2em)
+#set par(justify: true, leading: 12.9pt, spacing: 20.6pt, first-line-indent: (amount: 36pt, all: true))
 #set heading(numbering: "1.1")
-#show heading: set text(size: 12pt)
-#show heading.where(level: 1): it => block(above: 1.4em, below: 0.8em)[#it]
+#show heading: set text(size: 12pt, weight: "bold")
+#show heading.where(level: 1): it => block(above: 20.7pt, below: 0pt, it) + v(13.8pt)
 #set figure(supplement: [Gambar])
 #show figure.where(kind: table): set figure(supplement: [Tabel])
 #set raw(theme: none)
@@ -37,7 +39,9 @@
     #text(size: 14pt, weight: "bold")[#upper(mata-kuliah)]
     #v(0.4cm)
     #text(size: 12pt)[#pertemuan]
-    #v(1.2cm)
+    #v(0.8cm)
+    #image("logo-unida.png", height: 3.5cm)
+    #v(0.8cm)
     #text(size: 14pt, weight: "bold")[#judul]
     #v(3cm)
     #table(
@@ -115,7 +119,7 @@ Contoh tabel hasil pengamatan:
 #figure(
   table(
     columns: (auto, 1fr, auto),
-    stroke: 0.5pt + luma(180),
+    stroke: 0.7pt + black,
     table.header([*No*], [*Pengujian*], [*Hasil*]),
     [1], [Membuat tabel mahasiswa], [Berhasil],
     [2], [Menambah data mahasiswa], [Berhasil],

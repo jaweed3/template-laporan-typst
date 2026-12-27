@@ -1,7 +1,9 @@
 // ============================================================
 // Template Artikel / Paper (satu kolom)
-// Format umum jurnal Indonesia: abstrak dua bahasa, IMRaD,
-// sitasi IEEE dari refs.bib.
+// Belum ada PDF acuan, format umum jurnal Indonesia yang
+// diseragamkan dengan template lain di repo ini: abstrak dua
+// bahasa, IMRaD, sitasi IEEE dari refs.bib. Rinciannya di
+// FORMAT.md.
 // Compile: typst compile main.typ
 // ============================================================
 
@@ -15,10 +17,10 @@
 // ---------- Pengaturan halaman dan teks ----------
 #set page(paper: "a4", margin: 2.54cm, numbering: "1", number-align: bottom + center)
 #set text(font: ("Times New Roman", "Liberation Serif", "Linux Libertine O"), size: 11pt, lang: "id")
-#set par(justify: true, leading: 0.75em, spacing: 1.1em, first-line-indent: (amount: 1cm, all: false))
+#set par(justify: true, leading: 10.2pt, spacing: 16.5pt, first-line-indent: (amount: 28pt, all: true))
 #set heading(numbering: "1.1")
-#show heading: set text(size: 11pt)
-#show heading.where(level: 1): it => block(above: 1.3em, below: 0.7em)[#it]
+#show heading: set text(size: 11pt, weight: "bold")
+#show heading.where(level: 1): it => block(above: 16.5pt, below: 0pt, it) + v(11pt)
 #set figure(supplement: [Gambar])
 #show figure.where(kind: table): set figure(supplement: [Tabel])
 #show figure.caption: set text(size: 10pt)
@@ -91,7 +93,7 @@ perbandingannya dengan penelitian terdahulu.
 #figure(
   table(
     columns: (1fr, auto, auto),
-    stroke: 0.5pt + luma(180),
+    stroke: 0.7pt + black,
     align: (left, center, center),
     table.header([*Metode*], [*Akurasi (%)*], [*Waktu (ms)*]),
     [Metode pembanding], [90,1], [12,4],

@@ -1,6 +1,8 @@
 // ============================================================
 // Template Proposal Proyek / Kegiatan
 // Cocok untuk proposal lomba, proyek mata kuliah, dan kegiatan.
+// Belum ada PDF acuan, format umum yang diseragamkan dengan
+// template lain di repo ini. Rinciannya di FORMAT.md.
 // Compile: typst compile main.typ
 // ============================================================
 
@@ -13,12 +15,12 @@
 #let tanggal = "27 Desember 2026"
 
 // ---------- Pengaturan halaman dan teks ----------
-#set page(paper: "a4", margin: (left: 3cm, right: 3cm, top: 3cm, bottom: 3cm), numbering: "1", number-align: bottom + center)
+#set page(paper: "a4", margin: (left: 4cm, right: 3cm, top: 3cm, bottom: 3cm), numbering: "1", number-align: bottom + center)
 #set text(font: ("Times New Roman", "Liberation Serif", "Linux Libertine O"), size: 12pt, lang: "id")
-#set par(justify: true, leading: 0.85em, spacing: 1.2em, first-line-indent: (amount: 1.27cm, all: false))
+#set par(justify: true, leading: 12.9pt, spacing: 20.6pt, first-line-indent: (amount: 36pt, all: true))
 #set heading(numbering: "1.1")
-#show heading: set text(size: 12pt)
-#show heading.where(level: 1): it => block(above: 1.4em, below: 0.8em)[#it]
+#show heading: set text(size: 12pt, weight: "bold")
+#show heading.where(level: 1): it => block(above: 20.7pt, below: 0pt, it) + v(13.8pt)
 #set figure(supplement: [Gambar])
 #show figure.where(kind: table): set figure(supplement: [Tabel])
 
@@ -31,7 +33,9 @@
     #text(size: 16pt, weight: "bold")[#judul]
     #v(0.4cm)
     #subjudul
-    #v(2.5cm)
+    #v(1cm)
+    #image("logo-unida.png", height: 4cm)
+    #v(1cm)
     #table(
       columns: (auto, auto), stroke: none, align: left,
       [Tim], [: #tim],
@@ -54,6 +58,8 @@ penilai, jadi tuliskan yang paling penting saja, maksimal setengah halaman.
 
 #outline(title: [DAFTAR ISI], indent: auto)
 #pagebreak()
+#counter(page).update(1)
+#counter(heading).update(0)
 
 // ---------- Isi ----------
 = Latar Belakang
@@ -104,7 +110,7 @@ juga alat dan bahan yang dipakai.
 #figure(
   table(
     columns: (auto, 1fr, auto, auto, auto, auto),
-    stroke: 0.5pt + luma(180),
+    stroke: 0.7pt + black,
     table.header([*No*], [*Kegiatan*], [*Bulan 1*], [*Bulan 2*], [*Bulan 3*], [*Bulan 4*]),
     [1], [Studi literatur dan survei], [x], [], [], [],
     [2], [Perancangan sistem], [x], [x], [], [],
@@ -119,7 +125,7 @@ juga alat dan bahan yang dipakai.
 #figure(
   table(
     columns: (auto, 1fr, auto, auto, auto),
-    stroke: 0.5pt + luma(180),
+    stroke: 0.7pt + black,
     align: (center, left, center, right, right),
     table.header([*No*], [*Kebutuhan*], [*Jumlah*], [*Harga Satuan*], [*Total*]),
     [1], [Kebutuhan pertama], [1], [Rp500.000], [Rp500.000],

@@ -1,7 +1,9 @@
 // ============================================================
 // Template Makalah / Tugas Kuliah
-// Format umum kampus Indonesia: A4, Times New Roman 12,
-// spasi 1,5, margin kiri 4 cm dan sisi lain 3 cm.
+// Belum ada PDF acuan, format umum kampus Indonesia yang
+// diseragamkan dengan template lain di repo ini: A4, Times New
+// Roman 12, spasi 1,5, margin kiri 4 cm dan sisi lain 3 cm.
+// Rinciannya di FORMAT.md.
 // Compile: typst compile main.typ
 // ============================================================
 
@@ -24,10 +26,10 @@
   number-align: bottom + center,
 )
 #set text(font: ("Times New Roman", "Liberation Serif", "Linux Libertine O"), size: 12pt, lang: "id")
-#set par(justify: true, leading: 0.85em, spacing: 1.2em, first-line-indent: (amount: 1.27cm, all: false))
+#set par(justify: true, leading: 12.9pt, spacing: 20.6pt, first-line-indent: (amount: 36pt, all: true))
 #set heading(numbering: "1.1")
-#show heading: set text(size: 12pt)
-#show heading.where(level: 1): it => block(above: 1.4em, below: 0.8em)[#align(center)[#it]]
+#show heading: set text(size: 12pt, weight: "bold")
+#show heading.where(level: 1): it => align(center, block(above: 20.7pt, below: 0pt, it)) + v(13.8pt)
 #set figure(supplement: [Gambar])
 #show figure.where(kind: table): set figure(supplement: [Tabel])
 
@@ -40,7 +42,9 @@
     #text(size: 14pt, weight: "bold")[#upper(judul)]
     #v(1cm)
     Disusun untuk memenuhi tugas mata kuliah #mata-kuliah
-    #v(2.5cm)
+    #v(1cm)
+    #image("logo-unida.png", height: 4cm)
+    #v(1cm)
     #table(
       columns: (auto, auto), stroke: none, align: left,
       [Nama], [: #nama],
@@ -60,6 +64,8 @@
 // ---------- Daftar isi ----------
 #outline(title: [DAFTAR ISI], indent: auto)
 #pagebreak()
+#counter(page).update(1)
+#counter(heading).update(0)
 
 // ---------- Isi ----------
 = PENDAHULUAN
@@ -107,7 +113,7 @@ tambahkan gambar atau tabel seperlunya saja. Contoh tabel sederhana:
 #figure(
   table(
     columns: (auto, 1fr, 1fr),
-    stroke: 0.5pt + luma(180),
+    stroke: 0.7pt + black,
     table.header([*No*], [*Aspek*], [*Keterangan*]),
     [1], [Aspek pertama], [Penjelasan singkat],
     [2], [Aspek kedua], [Penjelasan singkat],

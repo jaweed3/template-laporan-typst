@@ -9,14 +9,22 @@ ganti variabel di bagian atas `main.typ`, lalu tulis isinya.
 
 | Folder | Kegunaan | Format |
 | --- | --- | --- |
-| `templates/01-laporan-praktikum` | Laporan praktikum per pertemuan | A4, margin 2,54 cm, spasi 1,5, ada contoh kode, screenshot, dan tabel hasil |
-| `templates/02-makalah` | Makalah dan tugas kuliah | A4, margin kiri 4 cm, sampul, daftar isi otomatis, daftar pustaka APA dari `refs.bib` |
-| `templates/03-proposal-proyek` | Proposal lomba, proyek, dan kegiatan | Ringkasan, jadwal kegiatan, dan rancangan anggaran |
-| `templates/04-artikel-paper` | Artikel atau paper satu kolom | Abstrak Indonesia dan Inggris, IMRaD, sitasi IEEE dari `refs.bib` |
-| `templates/05-laporan-magang` | Laporan magang atau PKL | Sampul, lembar pengesahan, daftar isi, logbook harian di lampiran |
+| `templates/01-laporan-praktikum` | Laporan praktikum per pertemuan | Format umum, belum ada PDF acuan, lihat `FORMAT.md` di foldernya |
+| `templates/02-makalah` | Makalah dan tugas kuliah | Format umum, belum ada PDF acuan, lihat `FORMAT.md` di foldernya |
+| `templates/03-proposal-proyek` | Proposal lomba, proyek, dan kegiatan | Format umum, belum ada PDF acuan, lihat `FORMAT.md` di foldernya |
+| `templates/04-artikel-paper` | Artikel atau paper satu kolom | Format umum, belum ada PDF acuan, lihat `FORMAT.md` di foldernya |
+| `templates/05-laporan-magang` | Laporan magang atau PKL | Format umum, belum ada PDF acuan, lihat `FORMAT.md` di foldernya |
 | `templates/06-skripsi` | Skripsi bahasa Inggris format UNIDA Gontor | Hasil pengukuran langsung dari PDF skripsi yang sudah diterima perpustakaan, lihat `FORMAT.md` di foldernya |
 | `templates/07-proposal-magang` | Proposal kegiatan magang format UNIDA Gontor | Hasil pengukuran langsung dari PDF proposal magang yang sudah jadi, lihat `FORMAT.md` di foldernya |
 | `templates/08-proposal-skripsi` | Proposal skripsi format UNIDA Gontor | Hasil pengukuran langsung dari PDF proposal skripsi yang sudah diuji, lihat `FORMAT.md` di foldernya |
+
+Template 01 sampai 05 belum punya PDF acuan. Formatnya format umum
+yang diseragamkan satu sama lain (Times New Roman, margin kiri 4 cm
+untuk dokumen kuliah, spasi 1,5, indentasi baris pertama 36pt, logo
+UNIDA di sampul), dan tiap foldernya punya `FORMAT.md` berisi
+disclaimer dan rincian formatnya. Template 06 sampai 08 formatnya
+hasil pengukuran langsung dari PDF acuan, rincian pengukurannya juga
+ada di `FORMAT.md` masing-masing.
 
 ## Cara pakai
 
